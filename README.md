@@ -126,4 +126,20 @@ const BitSunW = {
       </a>
     </td>
   </tr>
+  <tr>
+    <td width="50%">
+      <h3><img src="https://ochub.io/logo.png" width="28" alt="" /> OC Hub</h3>
+      <p>Create original character cards, organize your artwork, and share your characters.</p>
+      <a href="https://ochub.io/">
+        <img src="https://img.shields.io/badge/Visit-Website-6366F1?style=flat-square&logo=safari&logoColor=white" alt="Website" />
+      </a>
+    </td>
+    <td width="50%">
+      <h3><img src="https://filz.io/brand/v1/apple-touch-icon.png" width="28" alt="" /> Filz</h3>
+      <p>Share files and folders with a link. Preview supported files in your browser, with no signup required.</p>
+      <a href="https://filz.io/">
+        <img src="https://img.shields.io/badge/Visit-Website-6366F1?style=flat-square&logo=safari&logoColor=white" alt="Website" />
+      </a>
+    </td>
+  </tr>
 </table>
